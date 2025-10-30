@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La Liga Spanyol - Berita Seputar Sepakbola</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"> <i class="fas fa-futbol"></i> RANK Soccer News!
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdownKompetisi" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Kompetisi
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownKompetisi">
+                            <li>
+                                <h6 class="dropdown-header">Liga Top Eropa</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="liga_inggris.html">Liga Inggris</a></li>
+                            <li><a class="dropdown-item active" href="liga_spanyol.html">La Liga</a></li>
+                            <li><a class="dropdown-item" href="liga_itali.html">Serie A</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownNasional" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Nasional
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownNasional">
+                            <li><a class="dropdown-item" href="../lokal/timnas_indonesia.html">Timnas</a></li>
+                            <li><a class="dropdown-item" href="../lokal/liga1.html">Liga 1</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light">
+                            <i class="far fa-moon"></i> Mode Gelap
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-primary text-white py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">La Liga Spanyol</h1>
+            <p class="lead mb-4">Informasi lengkap jadwal, hasil, dan klasemen La Liga.</p>
+        </div>
+    </section>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-jadwal-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-jadwal" type="button" role="tab" aria-controls="pills-jadwal"
+                            aria-selected="true">Jadwal</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-hasil-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-hasil" type="button" role="tab" aria-controls="pills-hasil"
+                            aria-selected="false">Hasil</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-klasemen-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-klasemen" type="button" role="tab" aria-controls="pills-klasemen"
+                            aria-selected="false">Klasemen</button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-jadwal" role="tabpanel"
+                        aria-labelledby="pills-jadwal-tab">
+                        <section id="jadwal-liga-spanyol" class="mb-5">
+                            <h3 class="mb-3">Jadwal Pertandingan Mendatang La Liga</h3>
+                            <!--Jadwal 1-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 38</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Real_Madrid_CF.svg/20px-Real_Madrid_CF.svg.png"
+                                            alt="Real Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Real Madrid</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9TnH4B-d7W_uMBlOtCsKzEy23Q1OoexjbCg&s"
+                                            alt="Barcelona Logo" class="team-logo">
+                                        <p class="mb-0">Real Sociedad</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 21:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Jadwal 2-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 38</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/id/e/ea/A_Bilbao_logo.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Athletic Bilbao</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/640px-FC_Barcelona_%28crest%29.svg.png"
+                                            alt="Sevilla Logo" class="team-logo">
+                                        <p class="mb-0">Barcelona</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 23:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Jadwal 3-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 38</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9wVJrQ49CWQsJS2-1NoET4DaBy1VeKQhSNw&s"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Girona</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/id/thumb/f/f9/Atletico_Madrid_Logo_2024.svg/1200px-Atletico_Madrid_Logo_2024.svg.png"
+                                            alt="Sevilla Logo" class="team-logo">
+                                        <p class="mb-0">Atletico madrid</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 01:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Jadwal 4-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 38</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/XDClkrMKtkm3UTP2YKN6oQ_96x96.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Betis</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/QPbjvDwI_0Wuu4tCS2O6uw_96x96.png"
+                                            alt="Sevilla Logo" class="team-logo">
+                                        <p class="mb-0">Valencia</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 02:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Jadwal 5-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 38</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/TKitIqelDyN6M-kYt4Uc0g_96x96.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Espanyol</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/yOIfuEFVFzu1dD8HiJt9vA_96x96.png"
+                                            alt="Sevilla Logo" class="team-logo">
+                                        <p class="mb-0">Las palmas</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 04:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!--Hasil pertandingan-->
+                    <div class="tab-pane fade" id="pills-hasil" role="tabpanel" aria-labelledby="pills-hasil-tab">
+                        <section id="hasil-liga-spanyol" class="mb-5">
+                            <h3 class="mb-3">Hasil Pertandingan Terbaru La Liga</h3>
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 37</span>
+                                    <span>20 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/hCTs5EX3WjCMC5Jl3QE4Rw_96x96.png"
+                                            alt="Barcelona Logo" class="team-logo">
+                                        <p class="mb-0">Sevilla</p>
+                                    </div>
+                                    <span class="score">0 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/Th4fAVAZeCJWRcKoLW7koA_96x96.png"
+                                            alt="Sevilla Logo" class="team-logo">
+                                        <p class="mb-0">Madrid</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=3NoOfcc_vk0&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 2-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 37</span>
+                                    <span>20 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/paYnEE8hcrP96neHRNofhQ_96x96.png"
+                                            alt="Real Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Barcelona</p>
+                                    </div>
+                                    <span class="score">2 - 3</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/WKH7Ak5cYD6Qm1EEqXzmVw_96x96.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Villareal</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=pip9v0GZblc&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 3-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 37</span>
+                                    <span>21 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/pEqmA7CL-VRo4Llq3rwIPA_96x96.png"
+                                            alt="Real Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Atletico madrid</p>
+                                    </div>
+                                    <span class="score">4 - 1</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/XDClkrMKtkm3UTP2YKN6oQ_96x96.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Betis</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=IirRPq9Pwwk&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 4-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Jornada 37</span>
+                                    <span>21 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/w8tb1aeBfVZIj9tZXf7eZg_96x96.png"
+                                            alt="Real Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Real Sociedad</p>
+                                    </div>
+                                    <span class="score">3 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/sHiSmLm_rA0BOC5MfrNt8A_96x96.png"
+                                            alt="Atletico Madrid Logo" class="team-logo">
+                                        <p class="mb-0">Girona</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=TFenxM1Xy2w&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!--Kelasemen-->
+                    <div class="tab-pane fade" id="pills-klasemen" role="tabpanel" aria-labelledby="pills-klasemen-tab">
+                        <section id="klasemen-liga-spanyol" class="mb-5">
+                            <h3 class="mb-3">Klasemen 5 Besar Sementara Liga Spanyol 2024/2025</h3>
+                            <div class="card standing-card search-item">
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-striped table-hover">
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th>No</th>
+                                                    <th>Tim</th>
+                                                    <th>P</th>
+                                                    <th>M</th>
+                                                    <th>S</th>
+                                                    <th>K</th>
+                                                    <th>GM</th>
+                                                    <th>GK</th>
+                                                    <th>SG</th>
+                                                    <th>Poin</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>1</td>
+                                                    <td class="team-name">Barcelona</td>
+                                                    <td>37</td>
+                                                    <td>28</td>
+                                                    <td>4</td>
+                                                    <td>5</td>
+                                                    <td>10</td>
+                                                    <td>39</td>
+                                                    <td>+63</td>
+                                                    <td>85</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>2</td>
+                                                    <td class="team-name">Real Madrid</td>
+                                                    <td>37</td>
+                                                    <td>26</td>
+                                                    <td>6</td>
+                                                    <td>5</td>
+                                                    <td>78</td>
+                                                    <td>38</td>
+                                                    <td>+40</td>
+                                                    <td>81</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>3</td>
+                                                    <td class="team-name">Atlético Madrid</td>
+                                                    <td>37</td>
+                                                    <td>22</td>
+                                                    <td>10</td>
+                                                    <td>5</td>
+                                                    <td>68</td>
+                                                    <td>30</td>
+                                                    <td>+38</td>
+                                                    <td>73</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>4</td>
+                                                    <td class="team-name">Bilbao</td>
+                                                    <td>37</td>
+                                                    <td>19</td>
+                                                    <td>13</td>
+                                                    <td>3</td>
+                                                    <td>54</td>
+                                                    <td>29</td>
+                                                    <td>+25</td>
+                                                    <td>67</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>5</td>
+                                                    <td class="team-name">Villareal</td>
+                                                    <td>37</td>
+                                                    <td>20</td>
+                                                    <td>10</td>
+                                                    <td>7</td>
+                                                    <td>71</td>
+                                                    <td>51</td>
+                                                    <td>+20</td>
+                                                    <td>67</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Footer-->
+    <footer class="footer bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 RANK Soccer News!. Semua hak dilindungi.</p>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" id="loginModalContent">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login Pengguna</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Nama Pengguna</label>
+                            <input type="text" class="form-control" id="username" placeholder="Masukkan username">
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Kata Sandi</label>
+                            <input type="password" class="form-control" id="password" placeholder="Masukkan password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--js-->
+    <script src="../js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

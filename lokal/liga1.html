@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Liga 1 Indonesia - Berita Seputar Sepakbola</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!--Nav-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"> <i class="fas fa-futbol"></i> RANK Soccer News!
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownKompetisi" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Kompetisi
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownKompetisi">
+                            <li>
+                                <h6 class="dropdown-header">Liga Top Eropa</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="../liga/liga_inggris.html">Liga Inggris</a></li>
+                            <li><a class="dropdown-item" href="../liga/liga_spanyol.html">La Liga</a></li>
+                            <li><a class="dropdown-item" href="../liga/liga_itali.html">Serie A</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdownNasional" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Nasional
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownNasional">
+                            <li><a class="dropdown-item" href="timnas_indonesia.html">Timnas</a></li>
+                            <li><a class="dropdown-item" href="liga1.html">Liga 1</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light">
+                            <i class="far fa-moon"></i> Mode Gelap
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--Section-->
+    <section class="bg-primary text-white py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Liga 1 Indonesia</h1>
+            <p class="lead mb-4">Berita Terbaru Seputar Kompetisi Sepakbola Tertinggi Indonesia.</p>
+        </div>
+    </section>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-jadwal-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-jadwal" type="button" role="tab" aria-controls="pills-jadwal"
+                            aria-selected="true">Jadwal</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-hasil-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-hasil" type="button" role="tab" aria-controls="pills-hasil"
+                            aria-selected="false">Hasil</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-klasemen-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-klasemen" type="button" role="tab" aria-controls="pills-klasemen"
+                            aria-selected="false">Klasemen Liga</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-berita-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-berita" type="button" role="tab" aria-controls="pills-berita"
+                            aria-selected="false">Berita</button>
+                    </li>
+                </ul>
+                <!--jadwal-->
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-jadwal" role="tabpanel"
+                        aria-labelledby="pills-jadwal-tab">
+                        <section id="jadwal-liga1" class="mb-5">
+                            <h3 class="mb-3">Jadwal Pertandingan Liga 1</h3>
+                            <!--pertandingan 1-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 34</span>
+                                    <span>23 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/jz2h8KmLrZz9pgMq36GPtw_96x96.png"
+                                            alt="persik Logo" class="team-logo">
+                                        <p class="mb-0">persik</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/971nr7DeaQFsvjx3K-CIpA_96x96.png"
+                                            alt="Borneo Logo" class="team-logo">
+                                        <p class="mb-0">Borneo</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 15:30 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--pertandingan 2-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 34</span>
+                                    <span>23 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/sknmRTJdv0tHxLHy-H1L8Q_96x96.png"
+                                            alt="Persebaya Logo" class="team-logo">
+                                        <p class="mb-0">Persebaya Surabaya</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png"
+                                            alt="Logo_Bali_United Logo" class="team-logo">
+                                        <p class="mb-0">Bali United</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 19:00 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--pertandingan 3-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 34</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://assets.ligaindonesiabaru.com/uploads/images/logo/81/v/150/209.png"
+                                            alt="Dewa Logo" class="team-logo">
+                                        <p class="mb-0">Dewa United</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/GLyIWrZBKXTWi8XyhA462A_96x96.png"
+                                            alt="Psbs Logo" class="team-logo">
+                                        <p class="mb-0">Psbs Biak</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 15:30 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--pertandingan 4-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 34</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/zG89oHU9U0HCCF-zutao2Q_96x96.png"
+                                            alt="Persija Logo" class="team-logo">
+                                        <p class="mb-0">Persija jakarta</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/id/6/62/Malut_fc.png"
+                                            alt="Malut Logo" class="team-logo">
+                                        <p class="mb-0">Malut United</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 20:30 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--pertandingan 5-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 34</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/vz3sAUeQHGojebEtEtTFcg_96x96.png"
+                                            alt="Persib Logo" class="team-logo">
+                                        <p class="mb-0">Persib Bandung</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/N8ehfu0um3u2H7RwOfmmZg_96x96.png"
+                                            alt="Persis Logo" class="team-logo">
+                                        <p class="mb-0">Persis Solo</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 15:30 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!--Hasil-->
+                    <div class="tab-pane fade" id="pills-hasil" role="tabpanel" aria-labelledby="pills-hasil-tab">
+                        <section id="hasil-liga1" class="mb-5">
+                            <h3 class="mb-3">Hasil Pertandingan Liga 1</h3>
+                            <!--Hasil 1-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke-33 </span>
+                                    <span>16 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/KS6m2kDLyw-alBwraSvPZA_96x96.png"
+                                            alt="Persita Logo" class="team-logo">
+                                        <p class="mb-0">Persita</p>
+                                    </div>
+                                    <span class="score">2 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/vz3sAUeQHGojebEtEtTFcg_96x96.png"
+                                            alt="Persib Logo" class="team-logo">
+                                        <p class="mb-0">Persib</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=0BoDE2ZLcZ0&pp=ygUXaGFzaWwgcGVyc2l0YSB2cyBwZXJzaWI%3D"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 2-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke-33 </span>
+                                    <span>16 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://upload.wikimedia.org/wikipedia/id/6/62/Malut_fc.png"
+                                            alt="Persebaya Logo" class="team-logo">
+                                        <p class="mb-0">Malut United</p>
+                                    </div>
+                                    <span class="score">5 - 1</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/4WCvjYPKO3bItyA2lr35sQ_96x96.png"
+                                            alt="Persija Logo" class="team-logo">
+                                        <p class="mb-0">PSIS</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=hcbrZDcS83g&pp=ygUWbWFsdXQgdnMgcHNpcyBzZW1hcmFuZw%3D%3D"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 3-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke-33 </span>
+                                    <span>16 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/6jWWRbyJ1K3tu48xCP33Gg_96x96.png"
+                                            alt="Bali United Logo" class="team-logo">
+                                        <p class="mb-0">Bali United</p>
+                                    </div>
+                                    <span class="score">0 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/CNX6-D-GQreUaKK_8zdpnQ_96x96.png"
+                                            alt="Madura Logo" class="team-logo">
+                                        <p class="mb-0">Madura United</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=UEC6x32A6PU&pp=ygUhYmFsaSB1bml0ZWQgdnMgbWFkdXJhIHBla2FuIGtlIDMz"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 4-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke 33</span>
+                                    <span>17 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/O9oSqdIsDxMrh1sQAeJAMQ_96x96.png"
+                                            alt="PSS Logo" class="team-logo">
+                                        <p class="mb-0">PSS</p>
+                                    </div>
+                                    <span class="score">2 - 1</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/zG89oHU9U0HCCF-zutao2Q_96x96.png"
+                                            alt="Persija Logo" class="team-logo">
+                                        <p class="mb-0">Persija Jakarta</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=QRx6tI3UOkQ&pp=ygUacHNzIHZzIHBlcnNpamEgcGVrYW4ga2UgMzM%3D"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 5-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke 33</span>
+                                    <span>17 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/N8ehfu0um3u2H7RwOfmmZg_96x96.png"
+                                            alt="Persis Logo" class="team-logo">
+                                        <p class="mb-0">Persis</p>
+                                    </div>
+                                    <span class="score">1 - 1</span>
+                                    <div class="team-info">
+                                        <img src="https://iblindonesia.com/image/1040x650/20210825150213-219b7815-58a0-4182-aecf-24f540b9f9b4.jpeg"
+                                            alt="dewa united Logo" class="team-logo">
+                                        <p class="mb-0">Dewa united</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=bBGGEKG2S4o&pp=ygUZcGVyc2lzIHBzIGRld2FwZWthbiBrZSAzMw%3D%3D"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--Hasil 6-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan ke 33</span>
+                                    <span>17 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/GLyIWrZBKXTWi8XyhA462A_96x96.png"
+                                            alt="Psbs Biak Logo" class="team-logo">
+                                        <p class="mb-0">PSBS Biak</p>
+                                    </div>
+                                    <span class="score">0 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/gF6obPRsLgF7Oj3wEl7vtQ_96x96.png"
+                                            alt="Persija Logo" class="team-logo">
+                                        <p class="mb-0">Arema</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.vidio.com/watch/8721953-psbs-biak-vs-arema-fc-highlights-bri-liga-1-2024-25?utm_source=google&utm_medium=post-game&utm_campaign=liga1-ID"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="tab-pane fade" id="pills-klasemen" role="tabpanel" aria-labelledby="pills-klasemen-tab">
+                        <section id="klasemen-liga1" class="mb-5">
+                            <h3 class="mb-3">Klasemen 5 Besar Sementara Liga 1</h3>
+                            <div class="card standing-card search-item">
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-striped table-hover">
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th>#</th>
+                                                    <th>Tim</th>
+                                                    <th>P</th>
+                                                    <th>M</th>
+                                                    <th>S</th>
+                                                    <th>K</th>
+                                                    <th>GM</th>
+                                                    <th>GK</th>
+                                                    <th>SG</th>
+                                                    <th>Poin</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>1</td>
+                                                    <td>Persib Bandung</td>
+                                                    <td>33</td>
+                                                    <td>18</td>
+                                                    <td>12</td>
+                                                    <td>3</td>
+                                                    <td>60</td>
+                                                    <td>33</td>
+                                                    <td>27</td>
+                                                    <td>66</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>2</td>
+                                                    <td>Dewa United</td>
+                                                    <td>33</td>
+                                                    <td>16</td>
+                                                    <td>10</td>
+                                                    <td>7</td>
+                                                    <td>65</td>
+                                                    <td>33</td>
+                                                    <td>32</td>
+                                                    <td>58</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>3</td>
+                                                    <td>Malut United</td>
+                                                    <td>33</td>
+                                                    <td>14</td>
+                                                    <td>12</td>
+                                                    <td>7</td>
+                                                    <td>48</td>
+                                                    <td>33</td>
+                                                    <td>15</td>
+                                                    <td>54</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>4</td>
+                                                    <td>Persebaya Surabaya</td>
+                                                    <td>33</td>
+                                                    <td>14</td>
+                                                    <td>11</td>
+                                                    <td>8</td>
+                                                    <td>41</td>
+                                                    <td>38</td>
+                                                    <td>3</td>
+                                                    <td>53</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>5</td>
+                                                    <td>Borneo Fc</td>
+                                                    <td>33</td>
+                                                    <td>15</td>
+                                                    <td>8</td>
+                                                    <td>10</td>
+                                                    <td>50</td>
+                                                    <td>38</td>
+                                                    <td>12</td>
+                                                    <td>53</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="tab-pane fade" id="pills-berita" role="tabpanel" aria-labelledby="pills-berita-tab">
+                        <section id="berita-liga1" class="mb-5">
+                            <h3 class="mb-3">Berita Terbaru Liga 1</h3>
+                            <div class="card search-item mb-3">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFhBpdlLvFyLTUdTvYe-IMcpNjOONBGE5O9RkuTHYgRo1SDslJM9OV_Me6HP0ATu6-P0&usqp=CAU"
+                                            class="img-fluid rounded-start" alt="Pelatih Liga 1">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Klub Liga 1 Mulai Bersiap Hadapi Musim Baru, Transfer
+                                                Pemain Panas!</h5>
+                                            <p class="card-text">Beberapa klub Liga 1 aktif di bursa transfer,
+                                                mendatangkan pemain-pemain berkualitas untuk memperkuat skuad.</p>
+                                            <a href="#" class="btn btn-sm btn-primary">Baca Artikel Lengkap</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card search-item mb-3">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7r6AW-zK4K-5z15W22d81itXu9qN65o74AQhSE0tqUEM7jv8Ybzifa4u0YMv551G5dig&usqp=CAU"
+                                            class="img-fluid rounded-start" alt="Stadion Liga 1">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Daftar Lengkap Transfer Resmi 18 Klub BRI Liga 1
+                                                2025/2026</h5>
+                                            <p class="card-text">Daftar lengkap transfer pemain klub-klub BRI Liga 1
+                                                awal musim 2025/2026. Beberapa klub mulai merombak komposisi skuad demi
+                                                tampil lebih kompetitif.</p>
+                                            <a href="https://www.bola.net/indonesia/daftar-lengkap-transfer-resmi-18-klub-bri-liga-1-2025-2026-34a3ac.html"
+                                                class="btn btn-sm btn-primary">Baca Artikel Lengkap</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 RANK Soccer News!. Semua hak dilindungi.</p>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" id="loginModalContent">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login Pengguna</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Nama Pengguna</label>
+                            <input type="text" class="form-control" id="username" placeholder="Masukkan username">
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Kata Sandi</label>
+                            <input type="password" class="form-control" id="password" placeholder="Masukkan password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Serie A Italia - Berita Seputar Sepakbola</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"> <i class="fas fa-futbol"></i> RANK Soccer News!
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdownKompetisi" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Kompetisi
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownKompetisi">
+                            <li>
+                                <h6 class="dropdown-header">Liga Top Eropa</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="liga_inggris.html">Liga Inggris</a></li>
+                            <li><a class="dropdown-item" href="liga_spanyol.html">La Liga</a></li>
+                            <li><a class="dropdown-item active" href="liga_itali.html">Serie A</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="" id="navbarDropdownNasional" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Nasional
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdownNasional">
+                            <li><a class="dropdown-item" href="../lokal/timnas_indonesia.html">Timnas</a></li>
+                            <li><a class="dropdown-item" href="../lokal/liga1.html">Liga 1</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light">
+                            <i class="far fa-moon"></i> Mode Gelap
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--section-->
+    <section class="bg-primary text-white py-5 text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Serie A Italia</h1>
+            <p class="lead mb-4">Informasi lengkap jadwal, hasil, dan klasemen Serie A.</p>
+        </div>
+    </section>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-jadwal-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-jadwal" type="button" role="tab" aria-controls="pills-jadwal"
+                            aria-selected="true">Jadwal</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-hasil-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-hasil" type="button" role="tab" aria-controls="pills-hasil"
+                            aria-selected="false">Hasil</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-klasemen-tab" data-bs-toggle="pill"
+                            data-bs-target="#pills-klasemen" type="button" role="tab" aria-controls="pills-klasemen"
+                            aria-selected="false">Klasemen</button>
+                    </li>
+                </ul>
+                <!--jadwal-->
+                <div class="tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade show active" id="pills-jadwal" role="tabpanel"
+                        aria-labelledby="pills-jadwal-tab">
+                        <section id="jadwal-liga-italia" class="mb-5">
+                            <h3 class="mb-3">Jadwal Pertandingan Mendatang Serie A</h3>
+
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 38</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/114.png"
+                                            alt="Juventus Logo" class="team-logo">
+                                        <p class="mb-0">Napoli</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/e9XfySyGdfyJ4UzEkYwENw_96x96.png"
+                                            alt="Fiorentina Logo" class="team-logo">
+                                        <p class="mb-0">Cagliari</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 20:15 WIB</span>
+                                    <a href="https://www.bola.net/italia/prediksi-napoli-vs-cagliari-24-mei-2025-353eb2.html"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 38</span>
+                                    <span>25 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/l2-icwsMhIvsbRw8AwC1yg_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Inter Milan</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/6InMYSIcwGvDV1SD3-cPGA_96x96.png"
+                                            alt="AC Milan Logo" class="team-logo">
+                                        <p class="mb-0">Como</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 22:45 WIB</span>
+                                    <a href="https://www.bola.net/italia/prediksi-como-vs-inter-milan-24-mei-2025-b09ddd.html"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 38</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/WnKdNmw06v2lz7HjhqPRPw_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Bologna</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/85QkdgIOpAt-_EuQ9mKTPg_96x96.png"
+                                            alt="AC Milan Logo" class="team-logo">
+                                        <p class="mb-0">Genoa</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 01:45 WIB</span>
+                                    <a href="https://www.bola.net/italia/prediksi-como-vs-inter-milan-24-mei-2025-b09ddd.html"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 38</span>
+                                    <span>26 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/0E1JciuKLW0EbG48I5cFRQ_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Ac Milan</p>
+                                    </div>
+                                    <span class="versus">vs</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/g2S0HUWrWZX9hwKC87W11Q_96x96.png"
+                                            alt="AC Milan Logo" class="team-logo">
+                                        <p class="mb-0">Monza</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <span class="time">Pukul 02:15 WIB</span>
+                                    <a href="#" class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+
+                    <!--hasil pertandingan-->
+                    <div class="tab-pane fade" id="pills-hasil" role="tabpanel" aria-labelledby="pills-hasil-tab">
+                        <section id="hasil-liga-italia" class="mb-5">
+                            <h3 class="mb-3">Hasil Pertandingan Terbaru Serie A</h3>
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 37</span>
+                                    <span>19 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/85QkdgIOpAt-_EuQ9mKTPg_96x96.png"
+                                            alt="AC Milan Logo" class="team-logo">
+                                        <p class="mb-0">Genoa</p>
+                                    </div>
+                                    <span class="score">2 - 3</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/0XmrZHobvb6ua5tgMOnTEA_96x96.png"
+                                            alt="AS Roma Logo" class="team-logo">
+                                        <p class="mb-0">Atalanta</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=CxS8y7pACcY&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--hasil 2-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 37</span>
+                                    <span>19 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/6lal-0xwWtos5HI99HRvuQ_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Juventus</p>
+                                    </div>
+                                    <span class="score">2 - 0</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/92Aw_iasBENKmzvdpbTpHQ_96x96.png"
+                                            alt="Lazio Logo" class="team-logo">
+                                        <p class="mb-0">Udinese</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=LRZek8ZhhTM&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--hasil 3-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 37</span>
+                                    <span>19 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/BQdP4jUBFJfG7U_JBsFIMg_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Roma</p>
+                                    </div>
+                                    <span class="score">3 - 1</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/0E1JciuKLW0EbG48I5cFRQ_96x96.png"
+                                            alt="Lazio Logo" class="team-logo">
+                                        <p class="mb-0">Ac Milan</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=vp5PWelcnEY&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--hasil 4-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 37</span>
+                                    <span>20 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/l2-icwsMhIvsbRw8AwC1yg_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Inter Milan</p>
+                                    </div>
+                                    <span class="score">2 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/VCmS5WyitnqY3ECAr0UYGw_96x96.png"
+                                            alt="Lazio Logo" class="team-logo">
+                                        <p class="mb-0">Lazio</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=uUFasPAacow&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                            <!--hasil 5-->
+                            <div class="card match-card search-item">
+                                <div class="card-header">
+                                    <span>Pekan 37</span>
+                                    <span>20 Mei 2025</span>
+                                </div>
+                                <div class="card-body">
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/h-HS2cEVCwMJZFSlwYeWmA_96x96.png"
+                                            alt="Inter Milan Logo" class="team-logo">
+                                        <p class="mb-0">Fiorentina</p>
+                                    </div>
+                                    <span class="score">3 - 2</span>
+                                    <div class="team-info">
+                                        <img src="https://ssl.gstatic.com/onebox/media/sports/logos/WnKdNmw06v2lz7HjhqPRPw_96x96.png"
+                                            alt="Lazio Logo" class="team-logo">
+                                        <p class="mb-0">Bologna</p>
+                                    </div>
+                                </div>
+                                <div class="card-footer text-center">
+                                    <a href="https://www.youtube.com/watch?v=7t_zCz8a5iI&feature=onebox"
+                                        class="detail-link">Detail Pertandingan</a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <!--Kelasemen-->
+                    <div class="tab-pane fade" id="pills-klasemen" role="tabpanel" aria-labelledby="pills-klasemen-tab">
+                        <section id="klasemen-liga-italia" class="mb-5">
+                            <h3 class="mb-3">Klasemen 5 Besar Sementara Serie A Italia 2024/2025</h3>
+                            <div class="card standing-card search-item">
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-striped table-hover">
+                                            <thead class="table-dark">
+                                                <tr>
+                                                    <th>No</th>
+                                                    <th>Tim</th>
+                                                    <th>P</th>
+                                                    <th>M</th>
+                                                    <th>S</th>
+                                                    <th>K</th>
+                                                    <th>GM</th>
+                                                    <th>GK</th>
+                                                    <th>SG</th>
+                                                    <th>Poin</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>1</td>
+                                                    <td class="team-name-standing">Napoli</td>
+                                                    <td>37</td>
+                                                    <td>23</td>
+                                                    <td>10</td>
+                                                    <td>4</td>
+                                                    <td>59</td>
+                                                    <td>27</td>
+                                                    <td>+32</td>
+                                                    <td>79</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>2</td>
+                                                    <td class="team-name-standing">Inter Milan</td>
+                                                    <td>37</td>
+                                                    <td>23</td>
+                                                    <td>9</td>
+                                                    <td>5</td>
+                                                    <td>79</td>
+                                                    <td>35</td>
+                                                    <td>+44</td>
+                                                    <td>78</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>3</td>
+                                                    <td class="team-name-standing">Atalanta</td>
+                                                    <td>37</td>
+                                                    <td>21</td>
+                                                    <td>8</td>
+                                                    <td>8</td>
+                                                    <td>78</td>
+                                                    <td>37</td>
+                                                    <td>+41</td>
+                                                    <td>71</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>4</td>
+                                                    <td class="team-name-standing">Juventus</td>
+                                                    <td>37</td>
+                                                    <td>17</td>
+                                                    <td>16</td>
+                                                    <td>4</td>
+                                                    <td>58</td>
+                                                    <td>35</td>
+                                                    <td>+23</td>
+                                                    <td>67</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>5</td>
+                                                    <td class="team-name-standing">As Roma</td>
+                                                    <td>37</td>
+                                                    <td>19</td>
+                                                    <td>9</td>
+                                                    <td>9</td>
+                                                    <td>56</td>
+                                                    <td>35</td>
+                                                    <td>+21</td>
+                                                    <td>66</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Footer-->
+    <footer class="footer bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; 2025 RANK Soccer News!. Semua hak dilindungi.</p>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" id="loginModalContent">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="loginModalLabel">Login Pengguna</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Nama Pengguna</label>
+                            <input type="text" class="form-control" id="username" placeholder="Masukkan username">
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Kata Sandi</label>
+                            <input type="password" class="form-control" id="password" placeholder="Masukkan password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--js-->
+    <script src="../js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

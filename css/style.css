@@ -1,0 +1,185 @@
+/* Styling umum untuk body */
+body {
+    font-family: Arial, sans-serif; /* Font utama */
+    background-color: #f8f9fa; /* Background default */
+}
+
+/* Dark mode untuk body */
+body.dark-mode {
+    background-color: #121212 !important; /* Background gelap */
+    color: #f1f1f1 !important; /* Teks putih */
+}
+
+/* Dark mode untuk kartu */
+.card.dark-mode {
+    background-color: #1e1e1e; /* Kartu jadi gelap */
+    color: #ffffff; /* Teks putih */
+    border-color: #333; /* Border abu-abu gelap */
+}
+
+/* Dark mode untuk navbar dan footer */
+.navbar.dark-mode,
+.footer.dark-mode {
+    background-color: #000000 !important; /* Navbar/footer gelap */
+}
+
+/* Dark mode untuk konten modal */
+.modal-content.dark-mode {
+    background-color: #1e1e1e; /* Modal gelap */
+    color: #ffffff; /* Teks putih */
+}
+
+/* Dark mode untuk list group item */
+.list-group-item.dark-mode {
+    background-color: #2b2b2b; /* Item list gelap */
+    color: #f1f1f1; /* Teks putih */
+    border-color: #333; /* Border abu gelap */
+}
+
+/* Dark mode untuk tabel */
+.table.dark-mode th, .table.dark-mode td {
+    color: #f1f1f1; /* Teks putih */
+    border-color: #333; /* Border abu gelap */
+}
+
+/* Carousel utama */
+#mainCarousel {
+    max-height: 400px; /* Tinggi maksimal carousel */
+    overflow: hidden; /* Memotong gambar lebih besar */
+    border-radius: 8px; /* Sudut membulat */
+    margin-bottom: 30px; /* Jarak bawah */
+}
+
+#mainCarousel .carousel-item img {
+    width: 100%; /* Gambar penuh */
+    height: 400px; /* Tinggi tetap */
+    object-fit: cover; /* Crop gambar */
+}
+
+#mainCarousel .carousel-caption {
+    background-color: rgba(0, 0, 0, 0.6); /* Caption semi transparan */
+    padding: 15px; /* Ruang di dalam */
+    border-radius: 5px; /* Sudut membulat */
+}
+
+/* Sidebar */
+.sidebar {
+    padding: 20px; /* Padding dalam sidebar */
+    background-color: #e9ecef; /* Background abu muda */
+    border-radius: 8px; /* Sudut membulat */
+}
+
+body.dark-mode .sidebar {
+    background-color: #2b2b2b; /* Sidebar gelap */
+    color: #f1f1f1; /* Teks putih */
+}
+
+.sidebar .card {
+    margin-bottom: 15px; /* Jarak antar card di sidebar */
+}
+
+/* Kartu pertandingan */
+.match-card {
+    margin-bottom: 15px; /* Jarak bawah */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan ringan */
+}
+
+.match-card .card-header {
+    background-color: #f1f1f1; /* Header kartu abu muda */
+    font-weight: bold; /* Teks tebal */
+    display: flex; /* Flexbox horizontal */
+    justify-content: space-between; /* Antar elemen ke ujung */
+    align-items: center; /* Vertikal center */
+}
+
+body.dark-mode .match-card .card-header {
+    background-color: #2a2a2a; /* Header kartu gelap */
+    color: #f1f1f1; /* Teks putih */
+}
+
+.match-card .card-body {
+    display: flex; /* Flex horizontal */
+    justify-content: space-around; /* Jarak antar team */
+    align-items: center; /* Vertikal center */
+    text-align: center; /* Teks center */
+    padding: 15px; /* Ruang dalam */
+}
+
+.match-card .team-info {
+    flex: 1; /* Lebar sama */
+}
+
+.match-card .team-logo {
+    width: 40px; /* Logo kecil */
+    height: 40px;
+    object-fit: contain; /* Gambar tak terpotong */
+    margin-bottom: 5px; /* Jarak ke nama tim */
+}
+
+.match-card .score {
+    font-size: 1.5em; /* Ukuran besar */
+    font-weight: bold; /* Tebal */
+    margin: 0 10px; /* Jarak samping */
+}
+
+.match-card .time {
+    font-size: 0.9em; /* Ukuran kecil */
+    color: #6c757d; /* Abu muda */
+}
+
+body.dark-mode .match-card .time {
+    color: #a0a0a0; /* Abu terang di dark mode */
+}
+
+.match-card .versus {
+    font-size: 1.2em; /* Ukuran sedang */
+    font-weight: bold; /* Tebal */
+    margin: 0 5px; /* Jarak samping */
+}
+
+.match-card .detail-link {
+    font-size: 0.85em; /* Ukuran kecil */
+    margin-top: 10px; /* Jarak atas */
+    display: block; /* Tampilkan satu baris penuh */
+}
+
+/* Tabel klasemen */
+.standing-card .card-body {
+    padding: 0; /* Hilangkan padding default */
+}
+
+.standing-card .table {
+    margin-bottom: 0; /* Hilangkan margin bawaan */
+}
+
+.standing-card .table th,
+.standing-card .table td {
+    padding: 0.75rem; /* Padding sel tabel */
+    vertical-align: middle; /* Rata tengah vertikal */
+}
+
+.standing-card .table thead th {
+    background-color: #343a40; /* Header tabel abu gelap */
+    color: #fff; /* Teks putih */
+}
+
+body.dark-mode .standing-card .table thead th {
+    background-color: #000000; /* Header tabel hitam */
+    color: #fff; /* Teks putih */
+}
+
+/* Dropdown dark mode */
+.dropdown-menu.dropdown-menu-dark {
+    background-color: #343a40; /* Dropdown gelap */
+    color: #fff; /* Teks putih */
+}
+
+.dropdown-menu.dropdown-menu-dark .dropdown-item {
+    color: #fff; /* Item teks putih */
+}
+
+.dropdown-menu.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu.dropdown-menu-dark .dropdown-item:focus {
+    background-color: #495057; /* Hover item lebih terang */
+}
+
